@@ -6,7 +6,7 @@ Before data I worked for years in building automation and project management, so
 
 Some things I've worked on:
 
-- A governed data lake and a migration to Teradata at G2L Logística that serves millions of queries a day. I presented it at Teradata Possible 2024 in Los Angeles ([talk](https://www.teradata.com/events/possible/videos/g2l-logistica)).
+- A governed data lake and a migration to Teradata at G2L Logística that serves millions of queries a day. I presented it at Teradata Possible 2024 in Los Angeles ([talk]([https://www.teradata.com/events/possible/videos/g2l-logistica](https://www.linkedin.com/feed/update/urn:li:activity:7253063511319187457/))).
 - Near real-time pipelines for vehicle telemetry feeding a logistics control tower.
 - CI/CD, data quality and governance programs for data teams.
 
